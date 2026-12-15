@@ -1,6 +1,6 @@
-# FSD Practicals
+# Full Stack Development Practicals
 
-This repository contains the Full Stack Development practicals completed as part of my B.Tech CSE (Data Science) coursework.
+This repository contains the Full Stack Development practicals and assignments completed as part of my B.Tech CSE (Data Science) coursework.
 
 ## Student Details
 
@@ -10,6 +10,7 @@ This repository contains the Full Stack Development practicals completed as part
 - **Semester:** 3
 
 ## Technologies Used
+
 - HTML
 - CSS
 - JavaScript
@@ -30,20 +31,30 @@ This repository contains the Full Stack Development practicals completed as part
 7. **Experiment 7:** Installing and Setting Up MongoDB.
 8. **Experiment 8:** Performing CRUD Operations in MongoDB.
 9. **Experiment 9:** Creating a REST API using Express.js and MongoDB.
-10. **Experiment 10:** Uploading the MongoDB and Express.js Project to GitHub with a proper README.md, .gitignore and clean folder structure.
+10. **Experiment 10:** Uploading the MongoDB and Express.js Project to GitHub with README.md, .gitignore and a clean folder structure.
 
 ## Repository Structure
 
-- `EXP 1/` – Experiment 1
-- `fs module (EXP 2)/` – Experiment 2
-- `EXP 3/` – Experiment 3
-- `EXP 4/` – Experiment 4
-- `EXPERIMENT5.js` – Experiment 5
-- `EXP6/` – Experiment 6
-- `EXP 7and8/` – Experiments 7 and 8
-- `EXP 9(Assignment 3)/` – Experiment 9
-- `README.md` – Project documentation
-- `.gitignore` – Files excluded from Git tracking
+```text
+FSD 1 Apurva/
+│
+├── Assignment 1 (DS 'A')/
+├── Assignment 2/
+├── Assignment 3/
+├── EXP 1/
+├── EXP 3/
+├── EXP 4/
+├── EXP6/
+├── fs module (EXP 2)/
+├── EXP 7and8/
+├── EXP 9(Assignment 3)/
+│
+├── EXPERIMENT5.js
+├── Other HTML, CSS and JavaScript files
+│
+├── README.md
+└── .gitignore
+```
 
 ## How to Run
 
@@ -56,8 +67,4 @@ This repository contains the Full Stack Development practicals completed as part
    node filename.js
    ```
 
-## Author
-
-**Apurva Sinha**  
-B.Tech CSE (Data Science)  
-Semester 3
+5. For MongoDB experiments, ensure MongoDB is running before starting the server.
